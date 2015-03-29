@@ -1,4 +1,4 @@
-# Code Plan
+# Plan
 To implement a flexible Snake game that is loosely coupled enough to encourage new feature additions to an existing Snake game base.
 
 ## Board Class
