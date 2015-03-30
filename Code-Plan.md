@@ -45,6 +45,8 @@ other game related material for future game expansion.
 ## Resources
 * http://mirkokiefer.com/blog/2013/03/cmake-by-example/  -  For CMake
 * http://gafferongames.com/game-physics/fix-your-timestep/   -   Ultimate reference on getting a timestep right
+* http://lazyfoo.net/tutorials/SDL/ - For SDL tutorials
+* http://wiki.libsdl.org/APIByCategory - SDL API by relevant topic
 
 ## Code Style
 - Variable names separate words by underscores.
